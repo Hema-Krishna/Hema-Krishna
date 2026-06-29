@@ -1,23 +1,37 @@
-<!--
-**Hema-Krishna/Hema-Krishna*Act as an expert GitHub Profile README designer.
+Act as an expert GitHub Profile README designer.
 
 Create a premium, clean, modern, recruiter-friendly GitHub Profile README for a Software Engineering student.
 
-The design should be similar to top GitHub profiles, using clean markdown, shields.io badges, devicon icons, and tables.
+The design should be inspired by high-quality GitHub profiles with a clean layout, beautiful typography, shields.io badges, devicon icons, and a professional technology table.
 
-Do NOT include:
-- GitHub Stats
-- GitHub Streak
-- Top Languages
-- Visitor Counter
-- Contribution Snake
-- GitHub Metrics
-- GitHub Trophies
-- Any GitHub activity widgets
+The profile should focus on **Backend Development** and **Competitive Programming**.
 
-I want a minimal, elegant and professional profile.
+## Do NOT include
 
-━━━━━━━━━━━━━━━━━━━━━━
+* GitHub Stats
+* GitHub Streak
+* Top Languages
+* Visitor Counter
+* Contribution Snake
+* GitHub Metrics
+* GitHub Trophies
+* GitHub Activity
+* GitHub Contribution Graph
+* Projects section (GitHub already displays pinned repositories)
+* Portfolio section
+* Blog section
+* Support section
+* Random quotes
+* GIFs
+* Lottie animations
+* Typing animation
+* Spotify widgets
+* Coding time widgets
+* Any unnecessary decorations
+
+The design should be minimal, elegant and recruiter-friendly.
+
+---
 
 # About Me
 
@@ -33,139 +47,112 @@ B.Tech in Computer Science and Engineering (Artificial Intelligence)
 Experience:
 Summer Intern at IIT Jammu
 
-Short bio:
+Write a concise professional introduction (3-4 lines) highlighting:
 
-Passionate Backend Developer and Competitive Programmer with strong problem-solving skills. Interested in building scalable backend applications and continuously improving algorithmic thinking through competitive programming.
+* Backend Development
+* Problem Solving
+* Competitive Programming
+* Building scalable applications
 
-━━━━━━━━━━━━━━━━━━━━━━
+Do not exaggerate or invent achievements.
+
+---
 
 # Competitive Programming
 
-LeetCode
+Create a beautiful section using badges.
 
-• Guardian
-• Rating: 2128
-• Top 1%
+### LeetCode
 
-CodeChef
+* Guardian
+* Rating: 2128
+* Top 1%
 
-• 3★
-• Max Rating: 1629
+### CodeChef
 
-Achievements
+* 3★
+* Maximum Rating: 1629
 
-• Global Rank 106 in CodeChef Starters 228 (Rated)
+### Achievement
 
-━━━━━━━━━━━━━━━━━━━━━━
+* Global Rank 106 in CodeChef Starters 228 (Rated)
+
+---
 
 # Languages, Tools & Technologies
 
-Create a clean table with icons.
+Create a clean technology table using Devicon icons.
 
-Frontend
+### Frontend
 
-• HTML5
-• CSS3
+* HTML5
+* CSS3
 
-Programming Languages
+### Programming Languages
 
-• Python
-• JavaScript
+* Python
+* JavaScript
 
-Backend
+### Backend
 
-• Node.js
-• Express.js
-• REST APIs
+* Node.js
+* Express.js
+* REST APIs
 
-Databases
+### Databases
 
-• MongoDB
-• MySQL
+* MongoDB
+* MySQL
 
-Tools
+### Tools
 
-• Git
-• GitHub
-• VS Code
-• Postman
+* Git
+* GitHub
+* VS Code
+* Postman
 
-Do NOT include
+Do NOT include technologies that are not listed above.
 
-Docker
-AWS
-Linux
-Redis
-Kafka
-GraphQL
-Kubernetes
-Azure
-Spring
-Java
-C#
-React
-Next.js
-Tailwind
-Anything I don't know.
-
-━━━━━━━━━━━━━━━━━━━━━━
+---
 
 # Competitive Coding Profiles
 
-Create attractive badges/buttons for
+Create attractive Shields.io buttons for:
 
-LeetCode
+* LeetCode
+* CodeChef
 
-CodeChef
+Leave placeholders for profile links.
 
-━━━━━━━━━━━━━━━━━━━━━━
+---
 
-# Connect with Me
+# Connect With Me
 
-LinkedIn
+Create Shields.io badges for:
 
-Email
+* LinkedIn
+* Gmail
+* GitHub
 
-GitHub
+Leave placeholders for URLs.
 
-Use attractive badges.
+---
 
-━━━━━━━━━━━━━━━━━━━━━━
+## Design Requirements
 
-Requirements
+* Markdown only
+* Premium appearance
+* Dark mode compatible
+* Responsive
+* Minimalistic
+* Professional typography
+* Beautiful spacing
+* Modern section separators
+* Clean technology table
+* Shields.io badges
+* Devicon icons
+* No unnecessary animations
+* No emojis except section icons
+* Suitable for recruiters from Microsoft, Amazon, Google, Cisco, Flipkart, Walmart, Atlassian, and Juspay.
 
-• Premium appearance
-
-• Dark mode compatible
-
-• Modern layout
-
-• Responsive
-
-• Use markdown only
-
-• Use devicon icons
-
-• Use shields.io badges
-
-• Professional typography
-
-• No unnecessary animations
-
-• No emojis except section icons
-
-• Looks similar to high-quality GitHub profiles
-
-Return ONLY the complete README.md.* is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Return ONLY the complete README.md.
